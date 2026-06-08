@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a0a1a">
+<title>Flippy Bird</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="gameWrapper">
+  <div id="gameContainer">
+    <!-- Stars BG -->
+    <div class="stars-bg" id="starsBg"></div>
+
+    <!-- Canvas -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Mute Button -->
+    <button class="btn-mute" id="muteBtn" title="Toggle music">🔊</button>
+
+    <!-- HUD -->
+    <div id="hud">
+      <div id="scoreDisplay">0</div>
+      <div id="livesDisplay"></div>
+    </div>
+
+    <!-- Countdown -->
+    <div id="countdown"></div>
+
+    <!-- Start Screen -->
+    <div class="overlay active" id="startScreen">
+      <div class="bird-preview">🐦</div>
+      <div class="game-title">FLIPPY BIRD</div>
+      <div class="highscore-display" id="startHighScore">BEST: 0</div>
+      <div class="tap-hint">TAP / CLICK TO START</div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div class="overlay hidden" id="gameOverScreen">
+      <div class="go-title">GAME OVER</div>
+      <div class="score-card">
+        <span class="medal" id="medal">🥉</span>
+        <div class="score-label">SCORE</div>
+        <div class="score-value" id="finalScore">0</div>
+        <div class="best-score" id="finalBest">BEST: 0</div>
+      </div>
+      <button class="btn btn-primary" id="restartBtn">▶ PLAY AGAIN</button>
+      <script src="script.js"></script>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
